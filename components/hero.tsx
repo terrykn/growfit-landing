@@ -4,7 +4,6 @@ import { siteConfig } from "@/lib/site-config";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { BlurFade } from "@/components/ui/blur-fade";
 import { Ripple } from "@/components/ui/ripple";
-import { AuroraText } from "@/components/ui/aurora-text";
 import Link from "next/link";
 import Image from "next/image";
 import { InteractiveHoverButton } from "./ui/interactive-hover-button";
@@ -36,10 +35,8 @@ export function Hero() {
         </BlurFade>
 
         <BlurFade delay={0.1}>
-          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter max-w-4xl">
-            <AuroraText colors={["#FFE600", "#FF9500", "#FF4D2E", "#FF2A5F"]}>
-              {siteConfig.hero.headline}
-            </AuroraText>
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tighter max-w-4xl text-foreground">
+            {siteConfig.hero.headline}
           </h1>
         </BlurFade>
 

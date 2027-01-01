@@ -1,7 +1,6 @@
 "use client";
 
 import { siteConfig } from "@/lib/site-config";
-import { AnimatedGradientText } from "@/components/ui/animated-gradient-text";
 import Link from "next/link";
 import Image from "next/image";
 import { IconRenderer } from "./icon-renderer";
@@ -23,13 +22,9 @@ export function Footer() {
                   />
                 </div>
               )}
-              <AnimatedGradientText
-                colorFrom="#FFE600"
-                colorTo="#FF4D2E"
-                className="text-xl font-bold"
-              >
+              <span className="text-xl font-bold tracking-tight text-foreground">
                 {siteConfig.name}
-              </AnimatedGradientText>
+              </span>
             </Link>
             <p className="text-muted-foreground max-w-[340px] text-sm leading-relaxed">
               {siteConfig.footer.tagline}

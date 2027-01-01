@@ -162,13 +162,10 @@
     --muted-foreground: #5a5a66;
     --accent: #f2f2f5;
     --accent-foreground: #0d0d0f;
-    --destructive: #ff4d2e;
+    --destructive: #0d0d0f;
     --border: #e5e5ea;
     --input: #e5e5ea;
-    --ring: #00e5b0;
-    --growfit-calories: #ffe600;
-    --growfit-protein: #ff4d2e;
-    --growfit-train: #00e5b0;
+    --ring: #71717a;
     --radius: 1.5rem;
 }
 
@@ -187,13 +184,10 @@
     --muted-foreground: #a1a1aa;
     --accent: #1b1b1f;
     --accent-foreground: #fafafa;
-    --destructive: #ff4d2e;
+    --destructive: #fafafa;
     --border: rgba(255, 255, 255, 0.1);
     --input: rgba(255, 255, 255, 0.14);
-    --ring: #00e5b0;
-    --growfit-calories: #ffe600;
-    --growfit-protein: #ff4d2e;
-    --growfit-train: #00e5b0;
+    --ring: #71717a;
 }
 
 @layer base {

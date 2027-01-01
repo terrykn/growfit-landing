@@ -46,8 +46,14 @@ export function Pricing() {
                 )}
                 gradientColor={mounted && resolvedTheme === "dark" ? "#262626" : "#D9D9D955"}
                 borderGradient={tier.highlighted}
-                gradientFrom={tier.highlighted ? "#FF4D2E" : undefined}
-                gradientTo={tier.highlighted ? "#00E5B0" : undefined}
+                gradientFrom={
+                  tier.highlighted
+                    ? mounted && resolvedTheme === "dark"
+                      ? "#ffffff"
+                      : "#09090b"
+                    : undefined
+                }
+                gradientTo={tier.highlighted ? "#71717a" : undefined}
               >
                 <div className="flex flex-col h-full p-8">
                   {/* TOP SECTION: Name, Price, Description */}
@@ -55,7 +61,7 @@ export function Pricing() {
                     <div className="flex items-center justify-between gap-2 mb-2">
                       <h3 className="text-2xl font-bold">{tier.name}</h3>
                       {tier.highlighted && (
-                        <span className="rounded-full bg-[#FFE600] px-3 py-1 text-xs font-bold text-black">
+                        <span className="rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground">
                           Best Value
                         </span>
                       )}
@@ -71,7 +77,7 @@ export function Pricing() {
                       )}
                     </div>
                     {tier.billingNote && (
-                      <p className="text-xs font-medium text-[#00E5B0] mt-1.5">
+                      <p className="text-xs font-medium text-muted-foreground mt-1.5">
                         {tier.billingNote}
                       </p>
                     )}
@@ -84,8 +90,8 @@ export function Pricing() {
                   <div className="flex-grow space-y-3.5 mb-8">
                     {tier.features.map((feature, fIdx) => (
                       <div key={fIdx} className="flex items-start gap-3">
-                        <div className="mt-0.5 h-5 w-5 rounded-full bg-[#00E5B0]/15 flex items-center justify-center shrink-0">
-                          <Check className="h-3 w-3 text-[#00E5B0]" />
+                        <div className="mt-0.5 h-5 w-5 rounded-full bg-primary/10 flex items-center justify-center shrink-0">
+                          <Check className="h-3 w-3 text-primary" />
                         </div>
                         <span className="text-sm leading-snug">{feature}</span>
                       </div>

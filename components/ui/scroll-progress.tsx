@@ -22,7 +22,7 @@ export function ScrollProgress({
     <motion.div
       ref={ref}
       className={cn(
-        "fixed inset-x-0 top-0 z-50 h-0.5 origin-left bg-linear-to-r from-[#FFE600] via-[#FF8A00] to-[#FF4D2E]",
+        "fixed inset-x-0 top-0 z-50 h-0.5 origin-left bg-foreground",
         className
       )}
       style={{

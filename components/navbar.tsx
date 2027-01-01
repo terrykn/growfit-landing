@@ -5,7 +5,6 @@ import Image from "next/image";
 import { siteConfig } from "@/lib/site-config";
 import { Smartphone } from "lucide-react";
 import { InteractiveHoverButton } from "./ui/interactive-hover-button";
-import { AnimatedGradientText } from "./ui/animated-gradient-text";
 
 export function Navbar() {
   const ctaHref = siteConfig.hero.showWaitlist
@@ -28,15 +27,9 @@ export function Navbar() {
           ) : (
             <Smartphone className="h-6 w-6" />
           )}
-          <AnimatedGradientText
-            colorFrom="#FFE600"
-            colorTo="#FF4D2E"
-            className="inline-flex items-center justify-center py-1 transition ease-out"
-          >
-            <span className="text-xl font-bold tracking-tight">
-              {siteConfig.name}
-            </span>
-          </AnimatedGradientText>
+          <span className="text-xl font-bold tracking-tight text-foreground">
+            {siteConfig.name}
+          </span>
         </Link>
 
         {/* Desktop Links */}
