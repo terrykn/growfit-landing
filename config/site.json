@@ -1,0 +1,193 @@
+{
+  "name": "GrowFit",
+  "theme": "dark",
+  "appIcon": "/icon.png",
+  "logo": {
+    "text": "GrowFit"
+  },
+  "hero": {
+    "headline": "Track your meals and workouts in one place.",
+    "subheadline": "The only fitness app you need to grow strong. Log calories, protein, and every set.",
+    "cta": "Download for iOS",
+    "showWaitlist": false,
+    "showApple": true,
+    "showAndroid": false,
+    "appleLink": "#pricing",
+    "androidLink": "",
+    "showCount": "none",
+    "waitlistCount": 0,
+    "userCount": 0,
+    "userCountLabel": "lifters",
+    "primaryScreenshot": "/screenshots/ios_1_1.jpg",
+    "secondaryScreenshot": "/screenshots/ios_1_3.jpg",
+    "tertiaryScreenshot": "/screenshots/ios_1_4.jpg"
+  },
+  "pricing": {
+    "title": "Simple, honest pricing",
+    "subtitle": "Unlimited daily logging is free forever. Upgrade to Pro for AI photo meal scanning, adaptive targets, cloud sync, and unlimited routines.",
+    "tiers": [
+      {
+        "name": "Free",
+        "price": "$0",
+        "period": "forever",
+        "billingNote": "No account required",
+        "description": "Everything most lifters need to log meals and workouts every single day.",
+        "features": [
+          "Unlimited food & workout logging",
+          "Offline food database & barcode scanning",
+          "Custom foods, saved meals, recipes & water",
+          "Macro goals by gram & full data export",
+          "Up to 4 routines, 7 custom exercises & 2 splits",
+          "6 months of history & stats (older data stays saved locally)"
+        ],
+        "cta": "Start Free on iOS",
+        "highlighted": false
+      },
+      {
+        "name": "Pro",
+        "price": "$24.99",
+        "period": "/year",
+        "billingNote": "or $3.99/month",
+        "description": "For lifters who want faster AI logging, adaptive macro targets, and cloud backup.",
+        "features": [
+          "Everything in Free",
+          "AI photo meal scanning (fair-use cap)",
+          "Adaptive calorie & protein targets",
+          "Unlimited routines, custom exercises & splits",
+          "All-time workout & nutrition history",
+          "Cloud sync, backup & AI-agent connector"
+        ],
+        "cta": "Go Pro",
+        "highlighted": true
+      },
+      {
+        "name": "Lifetime",
+        "price": "$79",
+        "period": "one-time",
+        "billingNote": "Pay once, own Pro forever",
+        "description": "Skip the subscription. Unlock every Pro feature permanently with one payment.",
+        "features": [
+          "Everything in GrowFit Pro",
+          "AI photo meal scanning (fair-use cap)",
+          "Adaptive calorie & protein targets",
+          "Unlimited routines, splits & all-time history",
+          "Cloud sync, backup & AI-agent connector",
+          "All future Pro updates included"
+        ],
+        "cta": "Get Lifetime",
+        "highlighted": false
+      }
+    ]
+  },
+  "gallery": {
+    "title": "Designed for speed",
+    "subtitle": "Log in seconds. Save meals and routines for later.",
+    "screenshots": [
+      {
+        "url": "/screenshots/ios_1_1.jpg",
+        "label": "Today Dashboard"
+      },
+      {
+        "url": "/screenshots/ios_1_2.jpg",
+        "label": "Forever Free Core"
+      },
+      {
+        "url": "/screenshots/ios_1_3.jpg",
+        "label": "Barcode & AI Photo Scan"
+      },
+      {
+        "url": "/screenshots/ios_1_4.jpg",
+        "label": "Active Workout Logger"
+      },
+      {
+        "url": "/screenshots/ios_1_5.jpg",
+        "label": "Progressive Overload"
+      },
+      {
+        "url": "/screenshots/ios_1_6.jpg",
+        "label": "Insightful Stats & Body Map"
+      }
+    ]
+  },
+  "howItWorks": {
+    "title": "Tracking made effortless",
+    "steps": [
+      {
+        "label": "Snap a photo, log the meal",
+        "description": "Take a photo and instantly log the calories, protein, and macros in your meal.",
+        "screenshot": "/screenshots/ios_1_3.jpg"
+      },
+      {
+        "label": "Effortless workout logging",
+        "description": "Over 700+ exercises. Build routines, splits, and weekly training plans. Log with one tap, stay on pace with the rest timer, and celebrate every personal record.",
+        "screenshot": "/screenshots/ios_1_4.jpg"
+      },
+      {
+        "label": "Progressive overload and hidden trends",
+        "description": "Analyze your strength over time. Reveal your trends and changes.",
+        "screenshot": "/screenshots/ios_1_6.jpg"
+      }
+    ]
+  },
+  "waitlist": {
+    "anchor": "waitlist",
+    "title": "Get GrowFit on iOS",
+    "subtitle": "Track your meals and workouts in one clean, fast app.",
+    "iframeUrl": "",
+    "successMessage": "You're on the list!",
+    "disclaimer": "No spam. Unsubscribe anytime."
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "Is GrowFit really free for unlimited logging?",
+        "answer": "Yes. The Free plan includes unlimited daily food and workout logging, barcode scanning, the offline food database, macro goals by gram, water tracking, full data export, up to 4 routines, 7 custom exercises, 2 saved splits, and 6 months of history and stats. Any data older than 6 months stays safely stored locally on your device."
+      },
+      {
+        "question": "Does GrowFit work offline at the gym?",
+        "answer": "Yes. GrowFit is built offline-first on local SQLite storage with an offline food database and 700+ built-in exercises, so logging never stalls in a basement gym. With Pro, your data also syncs and backs up securely to the cloud."
+      },
+      {
+        "question": "How does AI photo meal scanning work?",
+        "answer": "Available on GrowFit Pro (with a fair-use cap), photo meal scanning lets you snap or pick a photo of your plate to estimate calories, protein, carbs, and fat in seconds. Photos are processed once and never stored."
+      },
+      {
+        "question": "What does GrowFit Pro include and how much does it cost?",
+        "answer": "Pro is $3.99/month, $24.99/year, or $79 for lifetime access. It unlocks AI photo meal scanning, adaptive calorie and protein targets, unlimited routines/custom exercises/splits, all-time history and stats, cloud sync and backup, and an AI-agent connector."
+      },
+      {
+        "question": "Will GrowFit support Apple Health or importing from Hevy and Strong?",
+        "answer": "Yes—Apple Health sync and Hevy/Strong workout import are planned as Free features in an upcoming release."
+      },
+      {
+        "question": "Does GrowFit support Light Mode as well as Dark Mode?",
+        "answer": "Yes! GrowFit ships with a bold black-and-charcoal Dark Mode and a crisp Light Mode."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Track your meals and workouts in one place.",
+    "links": [
+      { "label": "Privacy Policy", "href": "/privacy" },
+      { "label": "Terms of Service", "href": "/terms" }
+    ],
+    "socials": [
+      {
+        "icon": "FaTwitter",
+        "link": "https://twitter.com"
+      },
+      {
+        "icon": "FaInstagram",
+        "link": "https://instagram.com"
+      },
+      {
+        "icon": "FaGithub",
+        "link": "https://github.com"
+      }
+    ],
+    "copyright": "© 2026 GrowFit. All rights reserved."
+  },
+  "privacy": "# Privacy Policy\nLast updated: December 31, 2026\n\n## 1. Introduction\nGrowFit is built to respect your privacy. This policy explains what data we store, how it stays on your device, and how optional cloud features work.\n\n## 2. Offline-First Local Storage\nBy default, your workouts, meals, custom foods, recipes, body weight, and measurements are stored locally on your device using SQLite. You can export your data at any time on the Free plan.\n\n## 3. Cloud Sync & Accounts (Pro)\nIf you create an account or enable cloud sync and backup on GrowFit Pro, your fitness and nutrition logs are securely synced via Supabase so your history stays backed up and available across devices.\n\n## 4. Photo Meal Scanning\nWhen you use Pro AI photo meal scanning, meal photos are processed once to estimate calories and macros and are never permanently stored on our servers.\n\n## 5. Subscriptions\nSubscriptions and lifetime purchases ($3.99/month, $24.99/year, or $79 lifetime) are processed via Apple App Store and managed with RevenueCat. We do not have access to your payment card details.\n\n## 6. Your Control\nYou can export or delete your local data directly in GrowFit, and request deletion of any cloud-synced account data at any time.",
+  "terms": "# Terms of Service\nLast updated: December 31, 2026\n\n## 1. Acceptance of Terms\nBy downloading or using GrowFit, you agree to these Terms of Service.\n\n## 2. Health & Nutrition Disclaimer\nGrowFit provides workout logging, nutrition tracking, and estimated macro information (including AI photo meal scanning and adaptive targets) for informational purposes only. GrowFit does not provide medical advice. Consult a qualified healthcare professional before making significant changes to your diet or training.\n\n## 3. Free & Pro Plans\nGrowFit's Free tier offers unlimited daily food and workout logging with limits on saved routines (4), custom exercises (7), saved splits (2), and visible history (6 months; older data remains stored locally). GrowFit Pro is available as a monthly ($3.99/mo), annual ($24.99/yr), or one-time lifetime ($79) purchase via the App Store. AI photo meal scanning is subject to fair-use limits.\n\n## 4. Subscriptions & Billing\nAuto-renewing subscriptions renew automatically unless canceled at least 24 hours before the end of the current period in your Apple ID account settings.\n\n## 5. Intellectual Property\nAll software, designs, and brand assets associated with GrowFit are the property of GrowFit and its licensors.\n\n## 6. Changes to Terms\nWe may update these terms from time to time. Continued use of GrowFit after updates constitutes acceptance of the revised terms."
+}
