@@ -75,12 +75,17 @@ export async function POST(req: NextRequest) {
     })
 
     const text = await upstream.text()
+    const responseHeaders: Record<string, string> = {
+      ...CORS_HEADERS,
+      'Content-Type': upstream.headers.get('content-type') || 'application/json',
+    }
+    if (upstream.status === 401) {
+      responseHeaders['WWW-Authenticate'] =
+        'Bearer resource_metadata="https://getgrowfit.vercel.app/.well-known/oauth-protected-resource"'
+    }
     return new NextResponse(text, {
       status: upstream.status,
-      headers: {
-        ...CORS_HEADERS,
-        'Content-Type': upstream.headers.get('content-type') || 'application/json',
-      },
+      headers: responseHeaders,
     })
   } catch {
     return NextResponse.json(
