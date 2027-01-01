@@ -67,8 +67,8 @@ export function AppGallery() {
                 >
                   <div
                     className={cn(
-                      "relative overflow-hidden rounded-[2rem] border bg-black shadow-2xl transition-all",
-                      pos === 0 ? "border-white/25" : "border-white/10"
+                      "relative overflow-hidden rounded-[2rem] border bg-white shadow-2xl transition-all",
+                      pos === 0 ? "border-black/15 dark:border-white/25" : "border-black/10 dark:border-white/10"
                     )}
                   >
                     <img

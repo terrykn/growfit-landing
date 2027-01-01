@@ -18,9 +18,9 @@
     "waitlistCount": 0,
     "userCount": 0,
     "userCountLabel": "lifters",
-    "primaryScreenshot": "/screenshots/ios_1_1.jpg",
-    "secondaryScreenshot": "/screenshots/ios_1_3.jpg",
-    "tertiaryScreenshot": "/screenshots/ios_1_4.jpg"
+    "primaryScreenshot": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%201.png",
+    "secondaryScreenshot": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%203.png",
+    "tertiaryScreenshot": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%204.png"
   },
   "pricing": {
     "title": "Simple, honest pricing",
@@ -84,28 +84,32 @@
     "subtitle": "Log in seconds. Save meals and routines for later.",
     "screenshots": [
       {
-        "url": "/screenshots/ios_1_1.jpg",
+        "url": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%201.png",
         "label": "Today Dashboard"
       },
       {
-        "url": "/screenshots/ios_1_2.jpg",
-        "label": "Forever Free Core"
+        "url": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%202.png",
+        "label": "Home & Quick Log"
       },
       {
-        "url": "/screenshots/ios_1_3.jpg",
-        "label": "Barcode & AI Photo Scan"
+        "url": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%203.png",
+        "label": "Log Your Macros"
       },
       {
-        "url": "/screenshots/ios_1_4.jpg",
-        "label": "Active Workout Logger"
+        "url": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%204.png",
+        "label": "Grow Stronger"
       },
       {
-        "url": "/screenshots/ios_1_5.jpg",
-        "label": "Progressive Overload"
+        "url": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%205.png",
+        "label": "Training Stats"
       },
       {
-        "url": "/screenshots/ios_1_6.jpg",
-        "label": "Insightful Stats & Body Map"
+        "url": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%206.png",
+        "label": "Targets for Your Goals"
+      },
+      {
+        "url": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%207.png",
+        "label": "Make a Schedule"
       }
     ]
   },
@@ -115,17 +119,17 @@
       {
         "label": "Snap a photo, log the meal",
         "description": "Take a photo and instantly log the calories, protein, and macros in your meal.",
-        "screenshot": "/screenshots/ios_1_3.jpg"
+        "screenshot": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%203.png"
       },
       {
         "label": "Effortless workout logging",
         "description": "Over 700+ exercises. Build routines, splits, and weekly training plans. Log with one tap, stay on pace with the rest timer, and celebrate every personal record.",
-        "screenshot": "/screenshots/ios_1_4.jpg"
+        "screenshot": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%204.png"
       },
       {
         "label": "Progressive overload and hidden trends",
         "description": "Analyze your strength over time. Reveal your trends and changes.",
-        "screenshot": "/screenshots/ios_1_6.jpg"
+        "screenshot": "/screenshots/Apple%20iPhone%2016%20Pro%20Max%20Screenshot%205.png"
       }
     ]
   },

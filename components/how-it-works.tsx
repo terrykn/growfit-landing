@@ -37,7 +37,7 @@ export function HowItWorks() {
                     delay={0.2}
                     direction={idx % 2 === 1 ? "left" : "right"}
                   >
-                    <div className="w-64 sm:w-72 relative overflow-hidden rounded-[2rem] border border-white/15 bg-black shadow-2xl">
+                    <div className="w-64 sm:w-72 relative overflow-hidden rounded-[2rem] border border-black/10 dark:border-white/15 bg-white shadow-2xl">
                       <img
                         src={screenshotUrl}
                         alt={step.label}

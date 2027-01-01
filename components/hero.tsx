@@ -114,10 +114,10 @@ export function Hero() {
             <div className="relative flex items-center justify-center gap-2 md:gap-8">
               {/* Left Card */}
               <div className="w-40 sm:w-48 md:w-56 -rotate-[8deg] translate-x-6 md:translate-x-8 translate-y-8 transition-transform duration-500 hover:-translate-y-1 hover:z-20">
-                <div className="overflow-hidden rounded-[2rem] border border-white/15 bg-black shadow-2xl">
+                <div className="overflow-hidden rounded-[2rem] border border-black/10 dark:border-white/15 bg-white shadow-2xl">
                   <img
                     src={siteConfig.hero.secondaryScreenshot}
-                    alt="GrowFit barcode and AI photo meal scanning"
+                    alt="GrowFit macro logging and AI photo meal scanning"
                     className="block w-full h-auto"
                   />
                 </div>
@@ -125,7 +125,7 @@ export function Hero() {
 
               {/* Center Card (Primary) */}
               <div className="w-52 sm:w-60 md:w-68 z-10 transition-transform duration-500 hover:-translate-y-2">
-                <div className="overflow-hidden rounded-[2.25rem] border border-white/20 bg-black shadow-[0_25px_70px_-15px_rgba(0,0,0,0.75)]">
+                <div className="overflow-hidden rounded-[2.25rem] border border-black/10 dark:border-white/20 bg-white shadow-[0_25px_70px_-15px_rgba(0,0,0,0.5)]">
                   <img
                     src={siteConfig.hero.primaryScreenshot}
                     alt="GrowFit Today dashboard showing calories, protein, and workout"
@@ -136,10 +136,10 @@ export function Hero() {
 
               {/* Right Card */}
               <div className="w-40 sm:w-48 md:w-56 rotate-[8deg] -translate-x-6 md:-translate-x-8 translate-y-8 transition-transform duration-500 hover:-translate-y-1 hover:z-20">
-                <div className="overflow-hidden rounded-[2rem] border border-white/15 bg-black shadow-2xl">
+                <div className="overflow-hidden rounded-[2rem] border border-black/10 dark:border-white/15 bg-white shadow-2xl">
                   <img
                     src={siteConfig.hero.tertiaryScreenshot}
-                    alt="GrowFit active workout logging screen"
+                    alt="GrowFit active workout logging and exercise progress"
                     className="block w-full h-auto"
                   />
                 </div>
